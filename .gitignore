@@ -1,0 +1,6 @@
+build/
+bin/
+logs/
+exports/
+*.class
+.DS_Store
