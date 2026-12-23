@@ -133,7 +133,7 @@ public class DashboardFrame extends JFrame {
             if (Session.USERS.equals(moduleKey)) {
                 new UserDialog(this).setVisible(true);
             } else if (Session.MEDICINES.equals(moduleKey)) {
-                JOptionPane.showMessageDialog(this, "Medicine Inventory module coming soon.");
+                new MedicineDialog(this).setVisible(true);
             } else if (Session.SALES.equals(moduleKey)) {
                 JOptionPane.showMessageDialog(this, "Billing & Sales module coming soon.");
             } else if (Session.PRESCRIPTIONS.equals(moduleKey)) {
