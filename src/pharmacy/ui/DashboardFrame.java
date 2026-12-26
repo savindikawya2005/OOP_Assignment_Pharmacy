@@ -141,7 +141,7 @@ public class DashboardFrame extends JFrame {
             } else if (Session.SUPPLIERS.equals(moduleKey)) {
                 new SupplierDialog(this).setVisible(true);
             } else if (Session.REPORTS.equals(moduleKey)) {
-                JOptionPane.showMessageDialog(this, "Reports & Summary module coming soon.");
+                new ReportDialog(this).setVisible(true);
             }
         } catch (AccessDeniedException ex) {
             JOptionPane.showMessageDialog(this, ex.getMessage(), "Access Denied", JOptionPane.WARNING_MESSAGE);
